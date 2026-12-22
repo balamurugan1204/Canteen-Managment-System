@@ -1,0 +1,459 @@
+.schedule-page-root {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.schedule-container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+
+.schedule-container .back-link {
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.schedule-card-wrapper {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.schedule-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.cal-icon-box {
+  width: 52px;
+  height: 52px;
+  background: #ffedd5;
+  color: #ea580c;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.schedule-header h1 {
+  font-size: 1.85rem;
+  font-weight: 900;
+  margin: 0 0 6px;
+  letter-spacing: -0.5px;
+}
+
+.schedule-header p {
+  color: #64748b;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.selected-dish-pill {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.selected-dish-pill img {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.dish-details {
+  flex: 1;
+}
+
+.dish-details h4 {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.dish-details span {
+  font-size: 0.82rem;
+  color: #9a3412;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  padding: 4px 8px;
+}
+
+.qty-controls button {
+  background: none;
+  border: none;
+  color: #ea580c;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 24px;
+}
+
+.qty-controls span {
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.no-item-selected-box {
+  padding: 20px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.pick-dish-link {
+  color: #ea580c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.time-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.slot-chip {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 8px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #475569;
+  transition: all 0.15s;
+}
+
+.slot-chip.active {
+  background: #ea580c;
+  color: white;
+  border-color: #ea580c;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  outline: none;
+  background: #f8fafc;
+}
+
+.input-group input:focus {
+  border-color: #ea580c;
+  background: white;
+}
+
+.schedule-total-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 24px;
+}
+
+.total-figure {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: #ea580c;
+}
+
+.confirm-schedule-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: white;
+  border: none;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.3);
+}
+
+.confirm-schedule-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(234, 88, 12, 0.4);
+}
+
+.confirm-schedule-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .schedule-container {
+    padding: 16px 12px 60px;
+  }
+  .schedule-card-wrapper {
+    padding: 22px 16px;
+    border-radius: 18px;
+  }
+  .schedule-header h1 {
+    font-size: 1.55rem;
+  }
+  .selected-dish-pill {
+    padding: 10px;
+    gap: 10px;
+  }
+  .time-slots-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+/* ==========================================================================
+   Dark Theme Schedule Order Overrides
+   ========================================================================== */
+body.dark-theme .schedule-page-root,
+[data-theme="dark"] .schedule-page-root,
+.schedule-page-root.dark-theme {
+  background: #0b0f19 !important;
+  color: #f8fafc !important;
+}
+
+body.dark-theme .schedule-container .back-link,
+[data-theme="dark"] .schedule-container .back-link,
+.schedule-page-root.dark-theme .schedule-container .back-link {
+  color: #94a3b8 !important;
+}
+
+body.dark-theme .schedule-container .back-link:hover,
+[data-theme="dark"] .schedule-container .back-link:hover,
+.schedule-page-root.dark-theme .schedule-container .back-link:hover {
+  color: #ea580c !important;
+}
+
+body.dark-theme .schedule-card-wrapper,
+[data-theme="dark"] .schedule-card-wrapper,
+.schedule-page-root.dark-theme .schedule-card-wrapper {
+  background: #151d2f !important;
+  border-color: #2a3754 !important;
+  color: #f8fafc !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+body.dark-theme .cal-icon-box,
+[data-theme="dark"] .cal-icon-box,
+.schedule-page-root.dark-theme .cal-icon-box {
+  background: rgba(234, 88, 12, 0.2) !important;
+  color: #f97316 !important;
+}
+
+body.dark-theme .schedule-header h1,
+[data-theme="dark"] .schedule-header h1,
+.schedule-page-root.dark-theme .schedule-header h1 {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .schedule-header p,
+[data-theme="dark"] .schedule-header p,
+.schedule-page-root.dark-theme .schedule-header p {
+  color: #94a3b8 !important;
+}
+
+/* Selected Dish Pill */
+body.dark-theme .selected-dish-pill,
+[data-theme="dark"] .selected-dish-pill,
+.schedule-page-root.dark-theme .selected-dish-pill {
+  background: #1c263d !important;
+  border-color: #2a3754 !important;
+}
+
+body.dark-theme .dish-details h4,
+[data-theme="dark"] .dish-details h4,
+.schedule-page-root.dark-theme .dish-details h4 {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .dish-details span,
+[data-theme="dark"] .dish-details span,
+.schedule-page-root.dark-theme .dish-details span {
+  color: #fb923c !important;
+}
+
+body.dark-theme .qty-controls,
+[data-theme="dark"] .qty-controls,
+.schedule-page-root.dark-theme .qty-controls {
+  background: #151d2f !important;
+  border-color: #2a3754 !important;
+}
+
+body.dark-theme .qty-controls button,
+[data-theme="dark"] .qty-controls button,
+.schedule-page-root.dark-theme .qty-controls button {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .qty-controls button:hover,
+[data-theme="dark"] .qty-controls button:hover,
+.schedule-page-root.dark-theme .qty-controls button:hover {
+  color: #ea580c !important;
+}
+
+body.dark-theme .qty-controls span,
+[data-theme="dark"] .qty-controls span,
+.schedule-page-root.dark-theme .qty-controls span {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .no-item-selected-box,
+[data-theme="dark"] .no-item-selected-box,
+.schedule-page-root.dark-theme .no-item-selected-box {
+  background: #1c263d !important;
+  border-color: #2a3754 !important;
+  color: #94a3b8 !important;
+}
+
+body.dark-theme .pick-dish-link,
+[data-theme="dark"] .pick-dish-link,
+.schedule-page-root.dark-theme .pick-dish-link {
+  color: #f97316 !important;
+}
+
+/* Time Slots */
+body.dark-theme .section-label,
+[data-theme="dark"] .section-label,
+.schedule-page-root.dark-theme .section-label {
+  color: #cbd5e1 !important;
+}
+
+body.dark-theme .slot-chip,
+[data-theme="dark"] .slot-chip,
+.schedule-page-root.dark-theme .slot-chip {
+  background: #1c263d !important;
+  border-color: #2a3754 !important;
+  color: #94a3b8 !important;
+}
+
+body.dark-theme .slot-chip:hover,
+[data-theme="dark"] .slot-chip:hover,
+.schedule-page-root.dark-theme .slot-chip:hover {
+  background: #253352 !important;
+  color: #f8fafc !important;
+  border-color: #3b4d75 !important;
+}
+
+body.dark-theme .slot-chip.active,
+[data-theme="dark"] .slot-chip.active,
+.schedule-page-root.dark-theme .slot-chip.active {
+  background: #ea580c !important;
+  border-color: #ea580c !important;
+  color: #ffffff !important;
+}
+
+/* Form Inputs */
+body.dark-theme .input-group label,
+[data-theme="dark"] .input-group label,
+.schedule-page-root.dark-theme .input-group label {
+  color: #cbd5e1 !important;
+}
+
+body.dark-theme .input-group input,
+[data-theme="dark"] .input-group input,
+.schedule-page-root.dark-theme .input-group input {
+  background: #1c263d !important;
+  border-color: #2a3754 !important;
+  color: #f8fafc !important;
+}
+
+body.dark-theme .input-group input:focus,
+[data-theme="dark"] .input-group input:focus,
+.schedule-page-root.dark-theme .input-group input:focus {
+  border-color: #ea580c !important;
+  background: #253352 !important;
+}
+
+/* Total Banner */
+body.dark-theme .schedule-total-banner,
+[data-theme="dark"] .schedule-total-banner,
+.schedule-page-root.dark-theme .schedule-total-banner {
+  background: #1c263d !important;
+  border-color: #2a3754 !important;
+  color: #cbd5e1 !important;
+}
+
+body.dark-theme .schedule-total-banner span,
+[data-theme="dark"] .schedule-total-banner span,
+.schedule-page-root.dark-theme .schedule-total-banner span {
+  color: #cbd5e1 !important;
+}
+
+body.dark-theme .total-figure,
+[data-theme="dark"] .total-figure,
+.schedule-page-root.dark-theme .total-figure {
+  color: #ea580c !important;
+}
+
+body.dark-theme .confirm-schedule-btn:disabled,
+[data-theme="dark"] .confirm-schedule-btn:disabled,
+.schedule-page-root.dark-theme .confirm-schedule-btn:disabled {
+  background: #334155 !important;
+  color: #64748b !important;
+}
+
